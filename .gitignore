@@ -1,0 +1,16 @@
+# Build output
+build/
+*.dmg
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon generation temp
+/tmp/wifi_icon_*.png
+/tmp/WiFiMonitor.iconset/
+
+# Swift
+/tmp/swift_cache/
+/tmp/swift_modules/
